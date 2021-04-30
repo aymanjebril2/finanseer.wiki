@@ -22,7 +22,7 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 #### Responses
 | Response | Body | Cookies |
 |----------|------|---------|
-| 200      | ```{ "success": true }```| `user-id`, `user-token` |
+| 200      | ```{ "success": true, "email": email, "firstName": firstName, "lastName": lastName }```| `user-id`, `user-token` |
 | 400      | ```{ "success": false, "message": [FAILURE REASON] }```| |
 | 401      | ```{ "success": false, "message": "Invalid username/password combination" }```| |
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
