@@ -3,7 +3,7 @@
 Contracts between the `client` and `server` portions of the FinanSeer app
 
 * [Authentication endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#authentication)
-* [Finance endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#financee)
+* [Finance endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#finance)
 
 ## Authentication
 * [signin](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apisignin)
