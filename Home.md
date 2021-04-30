@@ -1,1 +1,5 @@
-Welcome to the finanseer wiki!
+Links to Wiki pages
+
+
+[[API Contract|API-Contract]]  
+[[Categories|categories]]
