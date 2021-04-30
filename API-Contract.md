@@ -3,11 +3,11 @@
 Contracts between the `client` and `server` portions of the FinanSeer app
 
 ## Authentication
-* [signin](https://github.com/aymanjebril2/finanseer/wiki/_new#post-signin)
-* [register](https://github.com/aymanjebril2/finanseer/wiki/_new#post-register)
-* [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/_new#post-forgot-password)
+* [signin](https://github.com/aymanjebril2/finanseer/wiki/_new#post-apisignin)
+* [register](https://github.com/aymanjebril2/finanseer/wiki/_new#post-apiregister)
+* [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/_new#post-apiforgot-password)
 
-### POST /signin
+### POST /api/signin
 
 #### Request Body:
 | Parameter | Type    | Required |
@@ -26,7 +26,7 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 
 * NOTE: We will not 404 on the sign-in page because that reveals information about whether a user has an account, which we don't want to do.
 
-### POST /register
+### POST /api/register
 
 #### Request Body:
 | Parameter | Type    | Required |
@@ -45,7 +45,7 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 
 * NOTE: we will not 401 on the register page if the account already exists, but rather 200 and instruct the user to check their email as normal
 
-### POST /forgot-password
+### POST /api/forgot-password
 
 #### Request Body:
 | Parameter | Type    | Required |
