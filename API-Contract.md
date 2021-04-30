@@ -66,6 +66,8 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 * [get overview](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinanceoverview)
 * [get monthly data](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinancemonthlyyearmonth)
 * [add item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinancetype)
+* [update item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinanceitemid)
+* [delete item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#delete-apifinanceitemid)
 
 ### GET /api/finance/overview
 
@@ -119,5 +121,47 @@ Requires user authentication cookies to find a response
 |----------|------|---------|
 | 200      | ```{ "success": true, "month": MONTH, "year": YEAR, "total": number, "income": [ITEM], "expenses": [ITEM] }```| |
 | 400      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+| 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
+| 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+
+### POST /api/finance/item/:id
+
+Requires user authentication cookies to find a response
+
+#### Path Parameters:
+| Parameter | Type    |
+|-----------|---------|
+| id        | string  | 
+
+#### Request Body:
+| Parameter | Type    | Required |
+|-----------|---------|----------|
+| name      | string  | true     |
+| value     | number  | true     |
+| timestamp | number  | true     |
+| category  | string  | false    |
+
+
+#### Responses
+| Response | Body | Cookies |
+|----------|------|---------|
+| 200      | ```{ "success": true }```| |
+| 400      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+| 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
+| 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+
+### DELETE /api/finance/item/:id
+
+Requires user authentication cookies to find a response
+
+#### Path Parameters:
+| Parameter | Type    |
+|-----------|---------|
+| id        | string  | 
+
+#### Responses
+| Response | Body | Cookies |
+|----------|------|---------|
+| 200      | ```{ "success": true }```| |
 | 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
