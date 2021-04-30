@@ -2,6 +2,9 @@
 
 Contracts between the `client` and `server` portions of the FinanSeer app
 
+* [Authentication endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#authentication)
+* [Finance endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#finance)
+
 ## Authentication
 * [signin](https://github.com/aymanjebril2/finanseer/wiki/_new#post-apisignin)
 * [register](https://github.com/aymanjebril2/finanseer/wiki/_new#post-apiregister)
@@ -57,4 +60,64 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 |----------|------|---------|
 | 200      | ```{ "success": true }```| |
 | 400      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+| 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+
+## Finance
+* [get overview](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#get-apifinanceoverview)
+* [get monthly data](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#get-apifinancemonthlyyearmonth)
+* [add item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#post-apifinancetype)
+
+### GET /api/finance/overview
+
+Requires user authentication cookies to find a response
+
+#### Responses
+| Response | Body | Cookies |
+|----------|------|---------|
+| 200      | ```{ "success": true, DATA TBD }```| |
+| 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
+| 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+
+### GET /api/finance/monthly/:year/:month
+
+Requires user authentication cookies to find a response
+
+#### Path Parameters:
+| Parameter | Type    | Format |
+|-----------|---------|--------|
+| year      | string  | YYYY   |
+| month     | string  | MM     |
+
+#### Responses
+| Response | Body | Cookies |
+|----------|------|---------|
+| 200      | ```{ "success": true, "month": MONTH, "year": YEAR, "total": number, "income": [ITEM], "expenses": [ITEM] }```| |
+| 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
+| 404      | ```{ "success": false, "message": "data not found" }```| removes any stale authentication cookies if present |
+| 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+
+### POST /api/finance/:type
+
+Requires user authentication cookies to find a response
+
+#### Path Parameters:
+| Parameter | Type    | Format |
+|-----------|---------|--------|
+| type      | enum    | `income \| expense` |
+
+#### Request Body:
+| Parameter | Type    | Required |
+|-----------|---------|----------|
+| name      | string  | true     |
+| value     | number  | true     |
+| timestamp | number  | true     |
+| category  | string  | false    |
+
+
+#### Responses
+| Response | Body | Cookies |
+|----------|------|---------|
+| 200      | ```{ "success": true, "month": MONTH, "year": YEAR, "total": number, "income": [ITEM], "expenses": [ITEM] }```| |
+| 400      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+| 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
