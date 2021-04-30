@@ -2,13 +2,13 @@
 
 Contracts between the `client` and `server` portions of the FinanSeer app
 
-* [Authentication endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#authentication)
-* [Finance endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#financee)
+* [Authentication endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#authentication)
+* [Finance endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#financee)
 
 ## Authentication
-* [signin](https://github.com/aymanjebril2/finanseer/wiki/#post-apisignin)
-* [register](https://github.com/aymanjebril2/finanseer/wiki/#post-apiregister)
-* [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/#post-apiforgot-password)
+* [signin](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apisignin)
+* [register](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiregister)
+* [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiforgot-password)
 
 ### POST /api/signin
 
