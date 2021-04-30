@@ -2,13 +2,13 @@
 
 Contracts between the `client` and `server` portions of the FinanSeer app
 
-* [Authentication endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#authentication)
-* [Finance endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#finance)
+* [Authentication endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#authentication)
+* [Finance endpoints](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#financee)
 
 ## Authentication
-* [signin](https://github.com/aymanjebril2/finanseer/wiki/_new#post-apisignin)
-* [register](https://github.com/aymanjebril2/finanseer/wiki/_new#post-apiregister)
-* [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/_new#post-apiforgot-password)
+* [signin](https://github.com/aymanjebril2/finanseer/wiki/#post-apisignin)
+* [register](https://github.com/aymanjebril2/finanseer/wiki/#post-apiregister)
+* [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/#post-apiforgot-password)
 
 ### POST /api/signin
 
@@ -63,9 +63,9 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
 
 ## Finance
-* [get overview](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#get-apifinanceoverview)
-* [get monthly data](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#get-apifinancemonthlyyearmonth)
-* [add item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/_edit#post-apifinancetype)
+* [get overview](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinanceoverview)
+* [get monthly data](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinancemonthlyyearmonth)
+* [add item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinancetype)
 
 ### GET /api/finance/overview
 
