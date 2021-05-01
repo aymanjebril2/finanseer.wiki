@@ -8,6 +8,7 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 ## Authentication
 * [signin](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apisignin)
 * [register](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiregister)
+* [verify](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiverify)
 * [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiforgot-password)
 
 ### POST /api/signin
@@ -47,6 +48,18 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
 
 * NOTE: we will not 401 on the register page if the account already exists, but rather 200 and instruct the user to check their email as normal
+
+### POST /api/verify
+
+#### Request Body:
+| Parameter | Type    | Required |
+|-----------|---------|----------|
+
+#### Responses
+| Response | Body | Cookies |
+|----------|------|---------|
+| 200      | ```{ "success": true }```| |
+| 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
 
 ### POST /api/forgot-password
 
