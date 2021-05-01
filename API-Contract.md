@@ -8,7 +8,7 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 ## Authentication
 * [signin](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apisignin)
 * [register](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiregister)
-* [verify](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiverify)
+* UNUSED [verify](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiverify)
 * [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiforgot-password)
 * [reset-password](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apireset-password)
 * [logout](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#delete-apilogout)
@@ -107,9 +107,9 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 
 ## Finance
 * [get overview](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinanceoverview)
-* [get monthly data](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinancemonthlyyearmonth)
+* UNUSED [get monthly data](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinancemonthlyyearmonth)
 * [add item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinancetype)
-* [update item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinanceid)
+* UNUSED [update item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinanceid)
 * [delete item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#delete-apifinanceid)
 
 ### GET /api/finance/overview
