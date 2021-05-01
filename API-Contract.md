@@ -10,6 +10,7 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 * [register](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiregister)
 * [verify](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiverify)
 * [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiforgot-password)
+* [reset-password](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apireset-password)
 
 ### POST /api/signin
 
@@ -67,6 +68,22 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 | Parameter | Type    | Required |
 |-----------|---------|----------|
 | email     | string  | true     |
+
+#### Responses
+| Response | Body | Cookies |
+|----------|------|---------|
+| 200      | ```{ "success": true }```| |
+| 400      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+| 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+
+### POST /api/reset-password
+
+#### Request Body:
+| Parameter | Type    | Required |
+|-----------|---------|----------|
+| email     | string  | true     |
+| password  | string  | true     |
+| token     | string  | true     |
 
 #### Responses
 | Response | Body | Cookies |
