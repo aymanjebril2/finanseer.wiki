@@ -141,7 +141,7 @@ Requires user authentication cookies to find a response
 | Parameter | Type    | Required |
 |-----------|---------|----------|
 | name      | string  | true     |
-| value     | number  | true     |
+| amount    | number  | true     |
 | timestamp | number  | true     |
 | category  | string  | false    |
 
