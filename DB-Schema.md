@@ -10,8 +10,8 @@
 | password    | string | false    |
 | firstName   | string | false    |
 | lastName    | string | false    |
-| created     | time   | false    |
-| lastLogin   | time   | true     |
+| ~created~   | ~time~ | ~false~  |
+| ~lastLogin~ | ~time~ | ~true~   |
 
 NOTE: depending on the DB we choose to use, types may change
 
@@ -21,7 +21,7 @@ NOTE: depending on the DB we choose to use, types may change
 |-------------|--------|----------|-------|
 | id          | string | false    | |
 | userId      | string | false    | foreign key to userTable |
-| name        | string | false    | |
+| ~name~      | ~string~ | ~false~ | |
 | value       | number | false    | |
 | category    | string | false    | |
 | timestamp   | time   | false    | |
