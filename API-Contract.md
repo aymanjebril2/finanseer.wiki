@@ -106,7 +106,7 @@ Requires user authentication cookies to find a response
 #### Responses
 | Response | Body | Cookies |
 |----------|------|---------|
-| 200      | ```{ "success": true, DATA TBD }```| |
+| 200      | ```{ "success": true, "transactions": [ITEM] }```| |
 | 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
 
