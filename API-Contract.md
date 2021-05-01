@@ -96,8 +96,8 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 * [get overview](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinanceoverview)
 * [get monthly data](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#get-apifinancemonthlyyearmonth)
 * [add item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinancetype)
-* [update item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinanceitemid)
-* [delete item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#delete-apifinanceitemid)
+* [update item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#post-apifinanceid)
+* [delete item](https://github.com/aymanjebril2/finanseer/wiki/API-Contract/#delete-apifinanceid)
 
 ### GET /api/finance/overview
 
@@ -154,7 +154,7 @@ Requires user authentication cookies to find a response
 | 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
 
-### POST /api/finance/item/:id
+### POST /api/finance/:id
 
 Requires user authentication cookies to find a response
 
@@ -180,7 +180,7 @@ Requires user authentication cookies to find a response
 | 401      | ```{ "success": false, "message": "user authentication failed" }```| removes any stale authentication cookies if present |
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
 
-### DELETE /api/finance/item/:id
+### DELETE /api/finance/:id
 
 Requires user authentication cookies to find a response
 
