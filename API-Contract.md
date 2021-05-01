@@ -11,6 +11,7 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 * [verify](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiverify)
 * [forgot-password](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apiforgot-password)
 * [reset-password](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#post-apireset-password)
+* [logout](https://github.com/aymanjebril2/finanseer/wiki/API-Contract#delete-apilogout)
 
 ### POST /api/signin
 
@@ -90,6 +91,18 @@ Contracts between the `client` and `server` portions of the FinanSeer app
 |----------|------|---------|
 | 200      | ```{ "success": true }```| |
 | 400      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+| 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
+
+### DELETE /api/logout
+
+#### Request Body:
+| Parameter | Type    | Required |
+|-----------|---------|----------|
+
+#### Responses
+| Response | Body | Cookies |
+|----------|------|---------|
+| 200      | ```{ "success": true }```| clears `user-id`, `user-token` |
 | 500      | ```{ "success": false, "message": [FAILURE REASON] }```| |
 
 ## Finance
