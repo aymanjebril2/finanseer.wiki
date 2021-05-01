@@ -166,7 +166,7 @@ Requires user authentication cookies to find a response
 #### Request Body:
 | Parameter | Type    | Required |
 |-----------|---------|----------|
-| name      | string  | true     |
+| name      | string  | false    |
 | value     | number  | true     |
 | timestamp | number  | true     |
 | category  | string  | false    |
